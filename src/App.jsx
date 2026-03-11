@@ -144,6 +144,26 @@ export default function App() {
                   v={v}
                 />
               )}
+            {/* ── Footer ── */}
+              <footer style={{
+                marginTop:60, paddingTop:20,
+                borderTop:`1px solid ${v.border}`,
+                display:"flex", alignItems:"center", justifyContent:"center", gap:8,
+              }}>
+                <span style={{ fontSize:12, color:v.textMuted, fontFamily:"Outfit,sans-serif" }}>
+                  crafted with
+                </span>
+                <span style={{ fontSize:13, color:v.accent }}>♥</span>
+                <span style={{ fontSize:12, color:v.textMuted, fontFamily:"Outfit,sans-serif" }}>
+                  by
+                </span>
+                <span style={{
+                  fontSize:12, fontFamily:"Lora,serif", fontWeight:600,
+                  color:v.textSecondary, letterSpacing:"0.3px",
+                }}>
+                  Alok Sonkar
+                </span>
+              </footer>
             </main>
           </div>
         )}
